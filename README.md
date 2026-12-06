@@ -1,5 +1,6 @@
-<h1 align="center">Salut, moi c'est Cyprien 👋</h1>
-<p align="center"><b>Étudiant ingénieur à l'ESME</b> · Finance de marché · Data science · Trading quantitatif</p>
+<h1 align="center">Bienvenu!! je suis Cyprien</h1>
+<p align="center"><b>Étudiant ingénieur à l'ESME</b> · Finance de marché · Data science · Projet quantitatif </p>
+<p align="center"><b>Je suis sur un nouveau projet sur l'analyse des commodities en utlisant des agents IA conçu avec Mistral </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -23,4 +24,4 @@
 ### 🧰 Compétences
 - **Finance quantitative** : backtesting, momentum, optimisation de Markowitz, gestion du risque (VaR, drawdown, stop-loss)
 - **Machine learning** : Random Forest, classification, feature engineering sur séries temporelles
-- **Outils** : Python, pandas, NumPy, SciPy, scikit-learn, Streamlit, Plotly, Excel / VBA, Git
+- **Outils** : Python, pandas, NumPy, SciPy, scikit-learn, Keras, Streamlit, Plotly, Excel / VBA, Git

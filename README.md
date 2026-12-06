@@ -17,7 +17,7 @@
 | Projet | Description | Stack |
 |---|---|---|
 | [**Dynamic Equity Portfolio Allocation**](https://github.com/Cyprien69/Dynamic-Equity-Portfolio-Allocation-) | Allocation dynamique d'un portefeuille de 97 actifs : momentum + Random Forest + Markowitz, filtre VIX. Backtest walk-forward 2013–2026 : Sharpe 1,09. Dashboard Streamlit interactif. | Python · scikit-learn · SciPy · Streamlit |
-| [**Quantitative Portfolio Monitoring & Risk Management**](https://github.com/Cyprien69/Quantitative-Portfolio-Monitoring-Risk-Management-) | Pipeline multi-agents (données → signaux → allocation → risque → backtest) piloté depuis Excel / VBA, avec dashboard web Streamlit. | Python · pandas · Excel VBA · Streamlit |
+| [**Quantitative Portfolio Monitoring & Risk Management**](https://github.com/Cyprien69/Quantitative-Portfolio-Monitoring-Risk-Management-) | Outil de supervision d'un portefeuille de 13 ETF piloté depuis Excel / VBA : momentum + Random Forest, alertes de risque, export PDF, actualisation automatique. Dashboard web Streamlit. | Python · scikit-learn · Excel VBA · Streamlit |
 
 ---
 

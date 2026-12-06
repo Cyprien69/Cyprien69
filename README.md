@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 Projets
+###  Projets
 
 | Projet | Description | Stack |
 |---|---|---|
@@ -21,7 +21,7 @@
 
 ---
 
-### 🧰 Compétences
+###  Compétences Dévelopées
 - **Finance quantitative** : backtesting, momentum, optimisation de Markowitz, gestion du risque (VaR, drawdown, stop-loss)
 - **Machine learning** : Random Forest, classification, feature engineering sur séries temporelles
 - **Outils** : Python, pandas, NumPy, SciPy, scikit-learn, Keras, Streamlit, Plotly, Excel / VBA, Git

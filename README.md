@@ -15,13 +15,10 @@
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**Portfolio-Allocation-RF**](https://github.com/Cyprien69/Portfolio-Allocation-RF) | Allocation dynamique d'un portefeuille de 97 actifs : momentum + Random Forest + Markowitz, filtre VIX et dashboard Streamlit. Backtest 2010–2026 : Sharpe 1,01. | Python · scikit-learn · SciPy · Streamlit |
-| [**Mini-Hedge-Fund-VBA**](https://github.com/Cyprien69/Mini-Hedge-Fund-VBA) | Pipeline multi-agents (data → signaux → allocation → risque → backtest) piloté depuis un dashboard Excel / VBA. | Python · pandas · Excel VBA |
+| [**Portfolio-Allocation-RF**](https://github.com/Cyprien69/Portfolio-Allocation-RF) | Allocation dynamique d'un portefeuille de 97 actifs : momentum + Random Forest + Markowitz, filtre VIX et dashboard Streamlit. Backtest 2010–2026 : Sharpe 1,01. Dashboard Streamlit interactif. | Python · scikit-learn · SciPy · Streamlit |
+| [**Mini-Hedge-Fund-VBA**](https://github.com/Cyprien69/Mini-Hedge-Fund-VBA) | Pipeline multi-agents (data → signaux → allocation → risque → backtest) piloté depuis Excel / VBA, avec dashboard web Streamlit. | Python · pandas · Excel VBA |
 
-### 🚧 Inachevé
-
-| Projet | Description |
-|---|---|
+---|---|
 | [Analyse-Macro-Micro-](https://github.com/Cyprien69/Analyse-Macro-Micro-) | Scanner d'opportunités boursières : prix, fondamentaux SEC, données macro, scoring. |
 | [bot2](https://github.com/Cyprien69/bot2) | Bot de trading crypto sur Binance : indicateurs techniques + filtre de machine learning. |
 

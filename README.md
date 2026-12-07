@@ -1,6 +1,6 @@
 <h1 align="center">Welcome! I'm Cyprien</h1>
 <p align="center"><b>Engineering student at ESME</b> · Financial markets · Data science · Quantitative projects</p>
-<p align="center">I am currently working on a new project analysing commodities with AI agents built on Mistral</p>
+<p align="center">I am currently working on a new project analysing commodities with AI agents built with Mistral API</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
